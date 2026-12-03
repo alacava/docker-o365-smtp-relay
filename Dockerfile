@@ -1,4 +1,4 @@
-FROM ubuntu@sha256:c35e29c9450151419d9448b0fd75374fec4fff364a27f176fb458d472dfc9e54
+FROM ubuntu@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 MAINTAINER Anthony La Cava "me@anthonylacava.com"
 
 ENV DEBIAN_FRONTEND noninteractive
